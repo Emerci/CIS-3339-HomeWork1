@@ -1,0 +1,6 @@
+node_modules/
+frontend/dist/
+npm-debug.log*
+.DS_Store
+.vscode/
+# NOTE: .env is intentionally NOT ignored - the assignment requires it to be committed.
